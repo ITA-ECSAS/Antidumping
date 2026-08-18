@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_cm4_ceptot",
+  "source_file": "Macros.sas",
+  "source_blob_sha": "3093de198b055f378cd07be435a9aad02cc29741",
+  "source_commit": "859fda52158c2aef47c733bd81d8abcb67396570",
+  "notes": "Caller for CM4_CEPTOT, the comparison-market macro that computes per-sale revenue/COGS/selling-expense/movement-expense and PROC MEANS SUMs them for CEP profit calculations. COMPANY libname aliased to WORK via PATHNAME() so the macro's own RESPONDENT_SEGMENT_STAGE output-naming convention runs unmodified. Mock CMSALES data (4 rows) stands in for the case-specific respondent database."
+}

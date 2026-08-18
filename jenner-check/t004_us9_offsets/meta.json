@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_us9_offsets",
+  "source_file": "Macros.sas",
+  "source_blob_sha": "3093de198b055f378cd07be435a9aad02cc29741",
+  "source_commit": "859fda52158c2aef47c733bd81d8abcb67396570",
+  "notes": "Caller for US9_OFFSETS, a statement-only macro (%INCLUDEd inside the margin program's own transaction-level DATA step) that compares CM vs U.S. commission dollars to compute a commission offset, then caps a CEP offset by indirect selling/inventory carrying costs. Mock per-transaction commission and CEP figures (4 rows) stand in for the case-specific sales database; math verified by hand against the MIN()/IF-THEN-ELSE logic."
+}

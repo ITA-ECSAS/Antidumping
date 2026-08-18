@@ -1,0 +1,8 @@
+                                                SALE TYPE CLASSIFICATION
+
+  Obs  SALEID  REPORTED_TYPE  SALE_TYPE  CEP_FIND
+    1  S001    CEP-RESALE     CEP               1
+    2  S002    EXPORT PRICE   EXP               0
+    3  S003    EXPORT PRICE   EXP               0
+    4  S004    CEP-RESALE     CEP               1
+

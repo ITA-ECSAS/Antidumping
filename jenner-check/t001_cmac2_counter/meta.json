@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cmac2_counter",
+  "source_file": "Common Macros.sas",
+  "source_blob_sha": "c8e3adf96c20e2479bedce37f306ac27e8355a51",
+  "source_commit": "859fda52158c2aef47c733bd81d8abcb67396570",
+  "notes": "Caller for CMAC2_COUNTER (PROC SQL SELECT COUNT(*) INTO :macrovar), the row-counting utility the repo's programs call after each data-quality filter. Mock USSALES data (8 rows) stands in for the case-specific COMPANY library; 3 rows are excluded for QTY/GUP <= 0, matching the repo's own NEGDATA exception-bucket pattern from G6_CHECK_SALES."
+}

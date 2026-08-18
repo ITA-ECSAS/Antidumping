@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA USSALES
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote USSALES (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA NEGDATA_US
+
+
+NOTE: Read 3 rows from USSALES.
+NOTE: Wrote NEGDATA_US (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable COUNT_NEGDATA_US =        3
+NOTE: PROC SQL statement used.
+# OF US SALES WITH PRICES AND/OR QTY <=0 (NEGDATA_US) =        3
+NOTE: PROC PRINT data=NEGDATA_US
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables

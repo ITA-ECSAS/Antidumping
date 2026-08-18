@@ -1,0 +1,8 @@
+                                       COMMISSION AND CEP OFFSETS BY TRANSACTION
+
+  Obs  SALEID  COMMDOL  USCOMM  COMOFFSET  RINDSELLH  CEPOFFSET
+    1  S001         12     8.5       -3.5         40          5
+    2  S002          6      15        7.5       22.5          7
+    3  S003         10      10          0         25          0
+    4  S004         20       4         -3         50         11
+

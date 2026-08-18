@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T00:00:00Z",
+  "_captured_run_id": "r_2bd7bd2987f3494e9f29a1ae1d9db126",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset CEPFIND has 1 observations and 1 variables.",
+    "NOTE: CEP_PRESENT = YES",
+    "NOTE: PROC PRINT completed: 4 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
