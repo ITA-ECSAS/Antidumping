@@ -1,0 +1,40 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA USSALES
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote USSALES (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA USSALES
+
+
+NOTE: Read 4 rows from USSALES.
+NOTE: Wrote USSALES (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset CEPFIND has 1 observations and 1 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _NULL_
+
+
+NOTE: Read 1 rows from CEPFIND.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA USSALES
+
+
+NOTE: Read 4 rows from USSALES.
+NOTE: Wrote USSALES (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: CEP_PRESENT = YES
+NOTE: PROC PRINT data=USSALES
+
+NOTE: PROC PRINT completed: 4 observations printed, 4 variables

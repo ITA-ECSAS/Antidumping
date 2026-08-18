@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T23:55:00Z",
+  "_captured_run_id": "r_dc469126d5ef49e1a702f4936d37b9df",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote USSALES (4 rows, 9 columns).",
+    "NOTE: Wrote USSALES (4 rows, 12 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,12 @@
+
+           ORIGINAL     CONVERTED
+               DATE          DATE
+           VARIABLE      VARIABLE
+  Obs   ===========   ===========
+
+    1  01/15/2024       15JAN2024
+    2  02/03/2024       03FEB2024
+    3  03/22/2024       22MAR2024
+    4  04/10/2024       10APR2024
+    5  05/05/2024       05MAY2024
+

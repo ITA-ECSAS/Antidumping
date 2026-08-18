@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_convert_to_usd",
+  "source_file": "Macros.sas",
+  "source_blob_sha": "3093de198b055f378cd07be435a9aad02cc29741",
+  "source_commit": "859fda52158c2aef47c733bd81d8abcb67396570",
+  "notes": "Caller for CONVERT_TO_USD, the array-based currency-conversion utility invoked by US3_USD_CONVERSION in the margin program: converts foreign-currency adjustment fields to U.S. dollars using a daily exchange rate, then drops the originals. Mock USSALES data (5 rows) plus a fabricated EXRATE_1 exchange rate stand in for the case-specific respondent database and Commerce-published daily rate."
+}

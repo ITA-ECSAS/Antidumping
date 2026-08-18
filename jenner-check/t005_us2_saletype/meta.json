@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_us2_saletype",
+  "source_file": "Macros.sas",
+  "source_blob_sha": "3093de198b055f378cd07be435a9aad02cc29741",
+  "source_commit": "859fda52158c2aef47c733bd81d8abcb67396570",
+  "notes": "Caller for US2_SALETYPE exercising its dynamic branch: when the reported sale-type variable isn't the literal CEP/EP, the macro searches it for the substring CEP via INDEX and uses PROC MEANS MAX + CALL SYMPUT to set a case-wide CEP_PRESENT flag. Mock USSALES data (4 rows, free-text REPORTED_TYPE values) stands in for the case-specific respondent database."
+}

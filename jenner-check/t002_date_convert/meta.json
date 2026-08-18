@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_date_convert",
+  "source_file": "Macros.sas",
+  "source_blob_sha": "3093de198b055f378cd07be435a9aad02cc29741",
+  "source_commit": "859fda52158c2aef47c733bd81d8abcb67396570",
+  "notes": "Caller for DATE_CONVERT, the macro the ME margin programs use on the sale-date variable: probes format with VFORMATN, and if not already a SAS date format, converts via the ANYDTDTE21 informat and prints a before/after comparison. Mock USSALES data (5 rows, dates as MM/DD/YYYY text) stands in for the case-specific respondent database that DATE_CONVERT is normally pointed at."
+}

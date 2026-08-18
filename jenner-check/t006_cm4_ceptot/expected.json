@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T00:15:00Z",
+  "_captured_run_id": "r_000ea401d9a5430ba470ac4ba21a68fb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote CMSALES (4 rows, 15 columns).",
+    "NOTE: Output dataset COMPANY.RESP1_INVEST_PRELIM_CMCEP has 1 observations and 4 variables.",
+    "NOTE: PROC PRINT completed: 1 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
